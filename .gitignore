@@ -1,0 +1,6 @@
+node_modules/
+data/cache.json
+data/feeds.json
+.env
+.DS_Store
+*.log

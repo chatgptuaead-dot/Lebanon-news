@@ -1,0 +1,25 @@
+{
+  "name": "lebanon-news",
+  "version": "1.0.0",
+  "description": "Aggregates Lebanese news sources into Lebanon and International sections, ranked by relevance and readership.",
+  "type": "module",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "demo": "DEMO=1 node server.js",
+    "refresh": "node scripts/refresh.js",
+    "test": "node --test \"test/*.test.js\""
+  },
+  "keywords": [
+    "lebanon",
+    "news",
+    "aggregator",
+    "rss"
+  ],
+  "license": "MIT",
+  "dependencies": {}
+}

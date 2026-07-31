@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+  <title>أخبار لبنان — تجميع من المصادر اللبنانية</title>
+  <meta name="description" content="موقع يجمع الأخبار من النهار والجمهورية ونداء الوطن والقوات اللبنانية والتيار وليبانون فايلز، مقسّمة إلى أخبار لبنان وأخبار العالم." />
+  <meta name="color-scheme" content="light dark" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ctext y='26' font-size='26'%3E%F0%9F%87%B1%F0%9F%87%A7%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main">تخطَّ إلى المحتوى</a>
+
+  <header class="site-header">
+    <div class="wrap header-inner">
+      <div class="brand">
+        <span class="brand-mark" aria-hidden="true"></span>
+        <div class="brand-text">
+          <h1>أخبار لبنان</h1>
+          <p>تجميع مباشر من ستة مصادر لبنانية</p>
+        </div>
+      </div>
+
+      <div class="header-actions">
+        <form class="search" role="search" id="search-form">
+          <label class="visually-hidden" for="search-input">ابحث في الأخبار</label>
+          <input id="search-input" type="search" placeholder="ابحث في العناوين…" autocomplete="off" />
+        </form>
+        <button type="button" id="refresh-btn" class="icon-btn" title="تحديث الأخبار">
+          <span aria-hidden="true">⟳</span>
+          <span class="visually-hidden">تحديث</span>
+        </button>
+        <button type="button" id="theme-btn" class="icon-btn" title="تبديل الوضع الليلي">
+          <span aria-hidden="true">◐</span>
+          <span class="visually-hidden">تبديل المظهر</span>
+        </button>
+      </div>
+    </div>
+
+    <nav class="wrap scopes" aria-label="أقسام الأخبار">
+      <button type="button" class="scope is-active" data-scope="lebanon">
+        أخبار لبنان <span class="count" data-count="lebanon"></span>
+      </button>
+      <button type="button" class="scope" data-scope="international">
+        أخبار العالم <span class="count" data-count="international"></span>
+      </button>
+    </nav>
+  </header>
+
+  <main id="main" class="wrap">
+    <section class="controls" aria-label="ترتيب وتصفية">
+      <div class="sorts" role="tablist" aria-label="طريقة الترتيب">
+        <button type="button" class="chip is-active" data-sort="relevant" role="tab" aria-selected="true">الأكثر أهمية</button>
+        <button type="button" class="chip" data-sort="read" role="tab" aria-selected="false">الأكثر قراءة</button>
+        <button type="button" class="chip" data-sort="latest" role="tab" aria-selected="false">الأحدث</button>
+      </div>
+
+      <div class="sources" id="source-filters" aria-label="تصفية حسب المصدر"></div>
+    </section>
+
+    <p class="method-note" id="method-note"></p>
+
+    <div id="status-bar" class="status-bar" hidden></div>
+
+    <section id="results" class="cards" aria-live="polite" aria-busy="true">
+      <div class="skeleton"></div>
+      <div class="skeleton"></div>
+      <div class="skeleton"></div>
+      <div class="skeleton"></div>
+      <div class="skeleton"></div>
+      <div class="skeleton"></div>
+    </section>
+
+    <div class="more-wrap">
+      <button type="button" id="more-btn" class="more-btn" hidden>عرض المزيد</button>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <h2>المصادر</h2>
+      <ul class="source-status" id="source-status"></ul>
+      <p class="disclaimer">
+        جميع العناوين والروابط تعود إلى مصادرها الأصلية، ويفتح كل خبر على موقع الناشر.
+        هذا الموقع أداة تجميع ولا ينشر محتوى خاصاً به.
+      </p>
+      <p class="generated" id="generated-at"></p>
+    </div>
+  </footer>
+
+  <script src="/app.js" type="module"></script>
+</body>
+</html>
